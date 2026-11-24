@@ -112,7 +112,7 @@ export default function Contact() {
               </h3>
 
               <p className="text-xs sm:text-sm text-neutral-300 leading-relaxed font-light">
-                Feel free to reach out via university email or connect directly through GitHub and LinkedIn.
+                Feel free to reach out via email or connect directly through GitHub and LinkedIn.
               </p>
             </div>
 
@@ -126,7 +126,7 @@ export default function Contact() {
                   </div>
                   <div className="min-w-0">
                     <div className="text-[11px] font-mono text-neutral-400 uppercase tracking-wider">
-                      University Email
+                      Email
                     </div>
                     <a
                       href={`mailto:${contactData.email}`}

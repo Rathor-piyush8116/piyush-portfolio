@@ -46,7 +46,7 @@ export default function Contributions() {
             className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-gradient-to-r from-amber-500/20 via-amber-400/15 to-amber-600/20 border border-amber-500/40 text-amber-300 text-xs font-mono shadow-[0_0_20px_rgba(245,158,11,0.2)]"
           >
             <Sparkles className="w-3.5 h-3.5 text-amber-400 animate-pulse" />
-            <span className="font-semibold">Section 4 • S&AI Open-Source Contributions (3 Marks Evaluation)</span>
+            <span className="font-semibold">Section 4 • Open-Source Contributions (3 Marks Evaluation)</span>
           </motion.div>
 
           <motion.h2
@@ -56,9 +56,9 @@ export default function Contributions() {
             transition={{ duration: 0.5, delay: 0.1 }}
             className="text-3xl sm:text-4xl md:text-5xl font-bold tracking-tight text-white"
           >
-            S&AI Contribution{' '}
+            My{' '}
             <span className="font-heading italic font-normal text-gold-gradient">
-              Dashboard
+              Contributions
             </span>
           </motion.h2>
 

@@ -19,8 +19,8 @@ export const personalInfo = {
   portfolioType: "Personal Developer + S&AI Academic Portfolio",
   githubUsername: "Rathor-piyush8116",
   githubUrl: "https://github.com/Rathor-piyush8116",
-  linkedinUrl: "https://www.linkedin.com/in/piyush-rathour-9a7465324/", // Editable LinkedIn
-  email: "piyush.rathour@nst.edu.in", // Editable professional email
+  linkedinUrl: "https://www.linkedin.com/in/piyush-rathour-4b1952277/",
+  email: "piyushrathour1046@gmail.com",
   avatarAlt: "Piyush Rathour",
   resumeUrl: "#contact", // Link to resume or contact
   heroTaglines: [
@@ -406,10 +406,10 @@ export const achievementsData = [
 export const contactData = {
   heading: "Let's Connect & Collaborate",
   subheading:
-    "Open for collaborative software engineering projects, S&AI open-source discussions, and technical opportunities.",
-  email: "piyush.rathour@nst.edu.in",
+    "Open for collaborative software engineering projects, open-source discussions, and technical opportunities.",
+  email: "piyushrathour1046@gmail.com",
   github: "https://github.com/Rathor-piyush8116",
-  linkedin: "https://www.linkedin.com/in/piyush-rathour-9a7465324/",
+  linkedin: "https://www.linkedin.com/in/piyush-rathour-4b1952277/",
   location: "India",
   status: "Available for Software Development Projects",
   socialLinks: [
@@ -421,14 +421,14 @@ export const contactData = {
     },
     {
       name: "LinkedIn",
-      url: "https://www.linkedin.com/in/piyush-rathour-9a7465324/",
+      url: "https://www.linkedin.com/in/piyush-rathour-4b1952277/",
       handle: "Piyush Rathour",
       icon: "Linkedin"
     },
     {
       name: "Email",
-      url: "mailto:piyush.rathour@nst.edu.in",
-      handle: "piyush.rathour@nst.edu.in",
+      url: "mailto:piyushrathour1046@gmail.com",
+      handle: "piyushrathour1046@gmail.com",
       icon: "Mail"
     }
   ]
@@ -438,7 +438,7 @@ export const navItems = [
   { label: "Home", href: "#hero" },
   { label: "About", href: "#about" },
   { label: "Skills", href: "#skills" },
-  { label: "S&AI Contributions", href: "#contributions", highlight: true },
+  { label: "My Contributions", href: "#contributions", highlight: true },
   { label: "Projects", href: "#projects" },
   { label: "Education", href: "#education" },
   { label: "Contact", href: "#contact" }

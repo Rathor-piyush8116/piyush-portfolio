@@ -24,7 +24,7 @@ Designed for the **NST S&AI Project Portfolio Evaluation (10 Marks Track)**, hig
 | **Section 1: Hero** | "Hi, I'm Piyush Rathour", "B.Tech CSE Student \| Aspiring Software Developer", 3D visual, action buttons | — | ✅ Implemented with Three.js |
 | **Section 2: About Me** | 3–5 sentence professional introduction covering degree, NST, 1st year, technical interests, career goals | **1.0 Mark** | ✅ Original academic profile |
 | **Section 3: Skills** | Categorized cards (Languages, Dev Tools, Frameworks, Collaborative Tools) with clickable repo/PR links | **1.5 Marks** | ✅ All skills link to verified repos |
-| **Section 4: S&AI Contributions** | Dashboard with repo name (`S&AI-Projects`), total PRs, Task IDs, PR titles, modifications, rationale, direct links | **3.0 Marks** | ✅ Expandable PR cards with rationale |
+| **Section 4: My Contributions** | Dashboard with repo name (`S&AI-Projects`), total PRs, Task IDs, PR titles, modifications, rationale, direct links | **3.0 Marks** | ✅ Expandable PR cards with rationale |
 | **Section 5: Projects** | Min. 2 detailed projects with Problem, Solution, Architecture, Stack, Individual Contribution, Repo, Docs, Demo | **2.5 Marks** | ✅ Tabbed breakdown architecture |
 | **Section 6: Education & Achievements** | B.Tech CSE at NST, timeline, academic accomplishments with verification links | **1.0 Mark** | ✅ Verified NST timeline |
 | **Section 7: Contact** | Professional email, GitHub (`Rathor-piyush8116`), LinkedIn, clickable icons | **1.0 Mark** | ✅ Working links & interactive dispatcher |
@@ -113,7 +113,7 @@ Generates optimized static output inside the `dist/` directory.
 All details are centralized in `src/data/portfolioData.js`. To add or edit:
 
 1. **Personal Information:** Edit `personalInfo` (name, email, linkedinUrl, taglines).
-2. **S&AI Contributions (3 Marks):** Add new PR objects to `saiContributions.pullRequests`:
+2. **My Contributions (3 Marks):** Add new PR objects to `saiContributions.pullRequests`:
    ```javascript
    {
      id: "pr-03",
