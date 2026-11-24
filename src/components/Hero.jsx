@@ -11,7 +11,7 @@ import {
   ChevronDown
 } from 'lucide-react';
 import { GithubIcon } from './BrandIcons';
-import ThreeVisual from './ThreeVisual';
+import PhotoReveal from './PhotoReveal';
 import { personalInfo } from '../data/portfolioData';
 
 export default function Hero() {
@@ -175,41 +175,14 @@ export default function Hero() {
 
           </div>
 
-          {/* Right Column: 3D Developer-Themed Visual */}
+          {/* Right Column: Interactive Portrait with Cinematic Photo Reveal */}
           <motion.div
-            initial={{ opacity: 0, scale: 0.9 }}
+            initial={{ opacity: 0, scale: 0.95 }}
             animate={{ opacity: 1, scale: 1 }}
             transition={{ duration: 0.8, delay: 0.2 }}
             className="lg:col-span-5 relative flex items-center justify-center"
           >
-            {/* Card Frame holding the 3D Canvas */}
-            <div className="w-full relative rounded-3xl p-1 bg-gradient-to-b from-amber-500/20 via-white/5 to-transparent shadow-2xl">
-              <div className="relative rounded-[22px] bg-neutral-950/80 backdrop-blur-xl border border-white/10 overflow-hidden">
-                
-                {/* 3D Visual */}
-                <ThreeVisual />
-
-                {/* Floating Tech Chips positioned around the 3D element */}
-                <motion.div
-                  animate={{ y: [0, -8, 0] }}
-                  transition={{ duration: 4, repeat: Infinity, ease: 'easeInOut' }}
-                  className="absolute top-6 left-6 px-3 py-1.5 rounded-xl bg-neutral-900/90 border border-amber-500/30 backdrop-blur-md shadow-lg flex items-center gap-2"
-                >
-                  <Code2 className="w-4 h-4 text-amber-400" />
-                  <span className="text-xs font-mono text-neutral-200">React & Three.js</span>
-                </motion.div>
-
-                <motion.div
-                  animate={{ y: [0, 8, 0] }}
-                  transition={{ duration: 4.5, repeat: Infinity, ease: 'easeInOut', delay: 1 }}
-                  className="absolute bottom-12 right-6 px-3 py-1.5 rounded-xl bg-neutral-900/90 border border-amber-500/30 backdrop-blur-md shadow-lg flex items-center gap-2"
-                >
-                  <Sparkles className="w-4 h-4 text-amber-400" />
-                  <span className="text-xs font-mono text-neutral-200">S&AI Verified Track</span>
-                </motion.div>
-
-              </div>
-            </div>
+            <PhotoReveal />
           </motion.div>
 
         </div>
