@@ -108,7 +108,7 @@ export default function PhotoReveal() {
             className="absolute inset-0 w-full h-full"
           >
             <img
-              src="/images/piyush.jpg"
+              src="/images/piyush-new.jpg"
               alt="Piyush Rathour | Developer"
               className="w-full h-full object-cover object-top"
             />
@@ -218,7 +218,7 @@ export default function PhotoReveal() {
                   className="group relative inline-flex items-center gap-2.5 px-6 py-3.5 rounded-xl font-semibold text-xs tracking-wider uppercase text-neutral-950 bg-gradient-to-r from-amber-400 via-amber-300 to-amber-500 hover:from-amber-300 hover:to-amber-400 transition-all shadow-[0_0_30px_rgba(245,158,11,0.45)] hover:shadow-[0_0_45px_rgba(245,158,11,0.7)] cursor-pointer"
                 >
                   <Sparkles className="w-4 h-4 text-neutral-950 animate-pulse" />
-                  <span>Reveal Who I Am</span>
+                  <span>Meet The Developer</span>
                 </motion.button>
               </motion.div>
             )}
