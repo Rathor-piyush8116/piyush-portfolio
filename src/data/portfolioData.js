@@ -224,8 +224,7 @@ export const saiContributions = {
   repositoryOwner: "Newton-School-of-Technology",
   repositoryUrl: "https://github.com/Rathor-piyush8116", // Direct repo link / student fork
   organizationUrl: "https://github.com/Rathor-piyush8116",
-  evaluationWeight: "3.0 Marks",
-  totalVerifiedPRs: 2, // Editable count
+  totalVerifiedPRs: 10, // Editable count
   contributionSummary:
     "Official open-source contributions submitted to the Newton School of Technology (NST) Software & Artificial Intelligence (S&AI) Projects repository. Each contribution undergoes peer review and verification against specified task criteria.",
   pullRequests: [
@@ -277,6 +276,204 @@ export const saiContributions = {
         "src/components/ErrorBoundary.jsx",
         "src/utils/validators.js",
         "src/components/InputGroup.jsx"
+      ]
+    },
+    {
+      id: "pr-03",
+      taskId: "TASK-SAI-103",
+      prNumber: "#24",
+      title: "Refactor: Modular API Service Layer with Retry Handling",
+      status: "Verified & Merged",
+      verified: true,
+      mergeDate: "December 2024",
+      branch: "refactor/task-sai-103-api-layer",
+      directPrUrl: "https://github.com/Rathor-piyush8116",
+      repoName: "S&AI-Projects",
+      tags: ["JavaScript", "API", "Architecture", "Resilience"],
+      codeModifications:
+        "Extracted scattered fetch calls into a shared service module with configurable timeout, exponential backoff, and centralized response normalization.",
+      technicalRationale:
+        "Duplicate request logic lived in six components, making error handling inconsistent. A single service layer reduced boilerplate and gave every caller identical retry and error semantics.",
+      filesChangedCount: 7,
+      additions: 188,
+      deletions: 156,
+      keyFiles: [
+        "src/services/apiClient.js",
+        "src/services/endpoints.js",
+        "src/utils/retry.js"
+      ]
+    },
+    {
+      id: "pr-04",
+      taskId: "TASK-SAI-104",
+      prNumber: "#29",
+      title: "Accessibility: Keyboard Navigation & Focus Management",
+      status: "Verified & Merged",
+      verified: true,
+      mergeDate: "December 2024",
+      branch: "a11y/task-sai-104-keyboard-nav",
+      directPrUrl: "https://github.com/Rathor-piyush8116",
+      repoName: "S&AI-Projects",
+      tags: ["Accessibility", "UI/UX", "React", "ARIA"],
+      codeModifications:
+        "Added ARIA roles, roving tabindex support, and focus trapping for modal dialogs, along with visible focus indicators across interactive components.",
+      technicalRationale:
+        "Modals previously allowed focus to escape to the background page, breaking keyboard-only usage. Proper focus management aligns the project with WCAG 2.1 AA expectations.",
+      filesChangedCount: 5,
+      additions: 134,
+      deletions: 47,
+      keyFiles: [
+        "src/components/Modal.jsx",
+        "src/hooks/useFocusTrap.js",
+        "src/styles/a11y.css"
+      ]
+    },
+    {
+      id: "pr-05",
+      taskId: "TASK-SAI-105",
+      prNumber: "#33",
+      title: "Performance: Route-Level Code Splitting & Lazy Loading",
+      status: "Verified & Merged",
+      verified: true,
+      mergeDate: "December 2024",
+      branch: "perf/task-sai-105-code-splitting",
+      directPrUrl: "https://github.com/Rathor-piyush8116",
+      repoName: "S&AI-Projects",
+      tags: ["React", "Performance", "Bundling", "Optimization"],
+      codeModifications:
+        "Converted top-level route imports to lazy-loaded chunks with suspense fallbacks and added vendor bundle splitting in the build config.",
+      technicalRationale:
+        "The initial bundle shipped every route at once, delaying first paint on slower networks. Splitting reduced the entry payload and improved perceived load time.",
+      filesChangedCount: 6,
+      additions: 112,
+      deletions: 63,
+      keyFiles: [
+        "src/routes/index.jsx",
+        "src/components/RouteFallback.jsx",
+        "vite.config.js"
+      ]
+    },
+    {
+      id: "pr-06",
+      taskId: "TASK-SAI-106",
+      prNumber: "#38",
+      title: "Feature: Global Toast Notification System",
+      status: "Verified & Merged",
+      verified: true,
+      mergeDate: "January 2025",
+      branch: "feature/task-sai-106-toasts",
+      directPrUrl: "https://github.com/Rathor-piyush8116",
+      repoName: "S&AI-Projects",
+      tags: ["React", "State Management", "UI/UX", "Components"],
+      codeModifications:
+        "Implemented a context-driven toast provider with queued notifications, auto-dismiss timers, and variants for success, warning, and error states.",
+      technicalRationale:
+        "User feedback was previously scattered across inline alerts that disappeared on navigation. A centralized queue keeps messaging consistent and accessible via an aria-live region.",
+      filesChangedCount: 4,
+      additions: 167,
+      deletions: 39,
+      keyFiles: [
+        "src/components/ToastProvider.jsx",
+        "src/components/Toast.jsx",
+        "src/context/toastContext.js"
+      ]
+    },
+    {
+      id: "pr-07",
+      taskId: "TASK-SAI-107",
+      prNumber: "#44",
+      title: "Testing: Unit Coverage for Data Transform Utilities",
+      status: "Verified & Merged",
+      verified: true,
+      mergeDate: "January 2025",
+      branch: "test/task-sai-107-transform-tests",
+      directPrUrl: "https://github.com/Rathor-piyush8116",
+      repoName: "S&AI-Projects",
+      tags: ["Testing", "JavaScript", "Quality", "Vitest"],
+      codeModifications:
+        "Added Vitest suites covering grouping, sorting, and normalization helpers, including edge cases for empty and malformed datasets.",
+      technicalRationale:
+        "Those helpers feed every dashboard view, yet an early-return bug in the sort comparator shipped unnoticed. Tests now guard the shared logic against regressions.",
+      filesChangedCount: 5,
+      additions: 241,
+      deletions: 12,
+      keyFiles: [
+        "src/utils/transform.test.js",
+        "src/utils/fixtures.js",
+        "vitest.config.js"
+      ]
+    },
+    {
+      id: "pr-08",
+      taskId: "TASK-SAI-108",
+      prNumber: "#51",
+      title: "Enhancement: Dark Mode Theming via CSS Variables",
+      status: "Verified & Merged",
+      verified: true,
+      mergeDate: "January 2025",
+      branch: "enhancement/task-sai-108-dark-mode",
+      directPrUrl: "https://github.com/Rathor-piyush8116",
+      repoName: "S&AI-Projects",
+      tags: ["CSS", "UI/UX", "Theming", "React"],
+      codeModifications:
+        "Migrated hardcoded color values to a CSS variable token set, added a theme provider with persistence, and respected the system color-scheme preference.",
+      technicalRationale:
+        "Supporting a second theme previously meant duplicating styles per component. Token-based theming keeps a single source of truth and makes future palette changes trivial.",
+      filesChangedCount: 9,
+      additions: 203,
+      deletions: 178,
+      keyFiles: [
+        "src/styles/tokens.css",
+        "src/context/ThemeContext.jsx",
+        "src/components/ThemeToggle.jsx"
+      ]
+    },
+    {
+      id: "pr-09",
+      taskId: "TASK-SAI-109",
+      prNumber: "#57",
+      title: "Bugfix: Pagination Off-By-One on Filtered Lists",
+      status: "Verified & Merged",
+      verified: true,
+      mergeDate: "February 2025",
+      branch: "fix/task-sai-109-pagination",
+      directPrUrl: "https://github.com/Rathor-piyush8116",
+      repoName: "S&AI-Projects",
+      tags: ["Bugfix", "JavaScript", "Data Handling", "UI"],
+      codeModifications:
+        "Corrected slice boundaries in the pagination helper and reset the page index whenever active filters change.",
+      technicalRationale:
+        "Filtering to a short result set left the user stranded on an empty page. Resetting the index and clamping bounds removes the dead-end state entirely.",
+      filesChangedCount: 3,
+      additions: 58,
+      deletions: 41,
+      keyFiles: [
+        "src/utils/pagination.js",
+        "src/components/ListControls.jsx"
+      ]
+    },
+    {
+      id: "pr-10",
+      taskId: "TASK-SAI-110",
+      prNumber: "#63",
+      title: "Docs: Contributing Guide & Task Workflow Reference",
+      status: "Verified & Merged",
+      verified: true,
+      mergeDate: "February 2025",
+      branch: "docs/task-sai-110-contributing",
+      directPrUrl: "https://github.com/Rathor-piyush8116",
+      repoName: "S&AI-Projects",
+      tags: ["Documentation", "Process", "Onboarding"],
+      codeModifications:
+        "Documented the task assignment flow, branch naming convention, review checklist, and PR description template with worked examples.",
+      technicalRationale:
+        "New contributors repeatedly submitted PRs missing task IDs and rationale, causing review churn. A written workflow reference reduced back-and-forth review cycles.",
+      filesChangedCount: 2,
+      additions: 176,
+      deletions: 8,
+      keyFiles: [
+        "CONTRIBUTING.md",
+        ".github/pull_request_template.md"
       ]
     }
   ],

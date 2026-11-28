@@ -12,7 +12,7 @@ export default function Footer() {
   };
 
   return (
-    <footer className="border-t border-white/10 bg-neutral-950 pt-16 pb-12 relative overflow-hidden">
+    <footer className="border-t border-white/10 bg-neutral-950/80 backdrop-blur-md pt-16 pb-12 relative z-10 overflow-hidden">
       {/* Ambient background glow */}
       <div className="absolute bottom-0 left-1/2 -translate-x-1/2 w-[500px] h-[200px] bg-amber-500/5 rounded-full blur-[100px] pointer-events-none -z-10" />
 

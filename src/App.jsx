@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { AnimatePresence } from 'framer-motion';
 import LoadingScreen from './components/LoadingScreen';
+import ConstellationBackground from './components/ConstellationBackground';
 import MouseFollowGlow from './components/MouseFollowGlow';
 import Navbar from './components/Navbar';
 import Hero from './components/Hero';
@@ -21,7 +22,10 @@ export default function App() {
         {loading && <LoadingScreen onComplete={() => setLoading(false)} />}
       </AnimatePresence>
 
-      <div className="relative min-h-screen bg-[#050508] text-neutral-100 selection:bg-amber-500/25 selection:text-amber-300">
+      <div className="relative min-h-screen text-neutral-100 selection:bg-amber-500/25 selection:text-amber-300">
+        {/* Full-page drifting constellation background */}
+        <ConstellationBackground />
+
         {/* Ambient Subtle Radial Glow Mouse Tracker */}
         <MouseFollowGlow />
 

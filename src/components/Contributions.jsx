@@ -9,7 +9,6 @@ import {
   CheckCircle2,
   FileCode,
   Sparkles,
-  ShieldCheck,
   FolderGit2,
   Layers,
   Clock,
@@ -128,8 +127,8 @@ export default function Contributions() {
             </div>
 
             {/* Right: Key Evaluation Metrics */}
-            <div className="md:col-span-5 grid grid-cols-2 gap-4">
-              <div className="p-4 rounded-2xl bg-neutral-950/70 border border-white/10 flex flex-col justify-between">
+            <div className="md:col-span-5">
+              <div className="p-4 rounded-2xl bg-neutral-950/70 border border-white/10 flex flex-col justify-between h-full">
                 <div className="text-xs font-mono text-neutral-400 flex items-center gap-1.5">
                   <GitPullRequest className="w-3.5 h-3.5 text-amber-400" />
                   Verified PRs
@@ -138,17 +137,6 @@ export default function Contributions() {
                   {saiContributions.pullRequests.length}
                 </div>
                 <div className="text-[11px] text-neutral-400 mt-1">Peer Reviewed & Merged</div>
-              </div>
-
-              <div className="p-4 rounded-2xl bg-neutral-950/70 border border-white/10 flex flex-col justify-between">
-                <div className="text-xs font-mono text-neutral-400 flex items-center gap-1.5">
-                  <ShieldCheck className="w-3.5 h-3.5 text-emerald-400" />
-                  Evaluation Weight
-                </div>
-                <div className="text-3xl font-bold text-emerald-400 font-syne mt-2">
-                  {saiContributions.evaluationWeight}
-                </div>
-                <div className="text-[11px] text-neutral-400 mt-1">NST Portfolio Criteria</div>
               </div>
             </div>
 
