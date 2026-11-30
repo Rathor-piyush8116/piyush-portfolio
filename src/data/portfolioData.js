@@ -74,28 +74,12 @@ export const skillCategories = [
     description: "Core languages utilized for algorithmic problem solving and application development.",
     skills: [
       {
-        name: "JavaScript (ES6+)",
-        level: "Proficient",
-        experience: "Modern async/await, DOM, modular design",
-        iconName: "FileCode2",
-        verifiedProjectUrl: "https://github.com/Rathor-piyush8116",
-        verifiedProjectName: "GitHub Repository / S&AI Codebase"
-      },
-      {
         name: "Python",
         level: "Intermediate",
         experience: "Data structures, automation scripts, core logic",
         iconName: "Terminal",
         verifiedProjectUrl: "https://github.com/Rathor-piyush8116",
         verifiedProjectName: "Algorithms & Scripting Repos"
-      },
-      {
-        name: "C / C++",
-        level: "Foundational",
-        experience: "Memory concepts, procedural logic, problem solving",
-        iconName: "Cpu",
-        verifiedProjectUrl: "https://github.com/Rathor-piyush8116",
-        verifiedProjectName: "Academic Computer Science Lab"
       },
       {
         name: "HTML5 / Semantic Web",
@@ -108,65 +92,10 @@ export const skillCategories = [
     ]
   },
   {
-    id: "frameworks",
-    categoryTitle: "Frameworks & Technologies",
-    description: "Modern component-based frameworks and responsive presentation libraries.",
-    skills: [
-      {
-        name: "React.js",
-        level: "Proficient",
-        experience: "Hooks, state management, component lifecycles",
-        iconName: "Layers",
-        verifiedProjectUrl: "https://github.com/Rathor-piyush8116/piyush-portfolio",
-        verifiedProjectName: "Interactive Developer Portfolio"
-      },
-      {
-        name: "Tailwind CSS",
-        level: "Proficient",
-        experience: "Utility-first design, fluid responsive layouts, dark themes",
-        iconName: "Palette",
-        verifiedProjectUrl: "https://github.com/Rathor-piyush8116/piyush-portfolio",
-        verifiedProjectName: "Modern UI Engineering"
-      },
-      {
-        name: "Three.js / 3D Canvas",
-        level: "Intermediate",
-        experience: "3D scene creation, particle meshes, interactive camera",
-        iconName: "Box",
-        verifiedProjectUrl: "https://github.com/Rathor-piyush8116/piyush-portfolio",
-        verifiedProjectName: "3D Visual Experience Engine"
-      },
-      {
-        name: "CSS3 / Modern Styling",
-        level: "Proficient",
-        experience: "Keyframe animations, Flexbox, CSS Grid, Glassmorphism",
-        iconName: "Sparkles",
-        verifiedProjectUrl: "https://github.com/Rathor-piyush8116",
-        verifiedProjectName: "Frontend Design Systems"
-      }
-    ]
-  },
-  {
     id: "dev-tools",
     categoryTitle: "Development Tools",
     description: "Build tooling, bundlers, and runtime development environments.",
     skills: [
-      {
-        name: "Vite",
-        level: "Proficient",
-        experience: "Fast HMR, optimized production rollup bundles",
-        iconName: "Zap",
-        verifiedProjectUrl: "https://github.com/Rathor-piyush8116/piyush-portfolio",
-        verifiedProjectName: "Vite React Build Pipeline"
-      },
-      {
-        name: "Node.js & NPM",
-        level: "Intermediate",
-        experience: "Package management, script orchestration, environment setups",
-        iconName: "Server",
-        verifiedProjectUrl: "https://github.com/Rathor-piyush8116",
-        verifiedProjectName: "Node Package Configurations"
-      },
       {
         name: "VS Code",
         level: "Advanced",
@@ -522,25 +451,47 @@ export const projectsData = [
     ]
   },
   {
-    id: "sai-algo-visualizer",
-    title: "Algorithmic Logic & Data Structure Explorer",
-    category: "Algorithms & Systems Education",
+    id: "resume-generator",
+    title: "ResumeCraft – AI Resume Builder & ATS Generator",
+    category: "Full-Stack Web & AI Optimization",
     problemStatement:
-      "Understanding abstract memory operations, tree traversals, and sorting algorithmic complexities is challenging for early engineering students when relying solely on static textbook diagrams.",
+      "Students and job seekers often struggle to format ATS-friendly resumes while simultaneously tailoring summaries, skills, and keyword density to pass automated screening systems.",
     solutionAndArchitecture:
-      "Constructed an interactive educational visualization engine that renders time-step executions of fundamental data structure operations. Built with component-based modular state allowing users to adjust step speed, input dynamic arrays, and inspect pointer transitions in real time.",
-    techStack: ["JavaScript", "HTML5 Canvas", "CSS3", "Algorithms", "Git"],
+      "Built a full-stack Flask web application (app.py) with REST API routes, persistent SQLite storage (database.py), and an AI NLP optimization module (ai_optimizer.py). Features an instant real-time live preview paired with 5 interchangeable industry-standard resume templates and PDF export.",
+    techStack: ["Python", "Flask", "SQLite", "JavaScript", "HTML5", "CSS3"],
     individualContribution:
-      "Designed algorithmic step-generation functions for sorting routines (Merge Sort, Quick Sort, Binary Search); mapped array index pointers to animated UI blocks; authored technical documentation explaining Big-O time and space complexity trade-offs.",
-    githubUrl: "https://github.com/Rathor-piyush8116",
-    documentationUrl: "https://github.com/Rathor-piyush8116",
-    liveDemoUrl: "https://github.com/Rathor-piyush8116",
+      "Engineered the Flask backend, SQLite CRUD persistence layer, and ATS scoring/skill-suggestion engine; built the split-pane live preview editor, 5 print-ready CSS resume templates, and SEO-optimized base layout with JSON-LD metadata.",
+    githubUrl: "https://github.com/Rathor-piyush8116/resume-generator",
+    documentationUrl: "https://github.com/Rathor-piyush8116/resume-generator#readme",
+    liveDemoUrl: "https://resume-generator-kaea.vercel.app",
     featured: true,
     highlights: [
-      "Real-time visual comparison of algorithmic operations",
-      "Dynamic step-by-step memory pointer highlights",
-      "Modular design easily extensible for graph traversals",
-      "Strict zero-dependency core execution engine"
+      "Real-time live resume preview with 5 interchangeable templates",
+      "AI NLP optimizer for ATS scoring, summaries, and skill suggestions",
+      "Persistent SQLite database storage with Save, Load, Update & Delete",
+      "Print-ready PDF export and SEO-optimized metadata"
+    ]
+  },
+  {
+    id: "doc-stange",
+    title: "Doctor Strange Sling Ring & Mystic Portal Filter",
+    category: "Computer Vision & Interactive Canvas",
+    problemStatement:
+      "Creating responsive, low-latency augmented-reality visual effects directly in the browser without heavy native installs requires combining real-time hand-tracking with high-framerate procedural rendering.",
+    solutionAndArchitecture:
+      "Developed an in-browser real-time hand-gesture filter powered by MediaPipe Tasks-Vision (HandLandmarker) and a 60 FPS HTML5 Canvas 2D particle engine. Includes a 5-frame stability filter, dynamic HSL color blending, and a zero-dependency procedural Web Audio API synthesizer.",
+    techStack: ["JavaScript", "HTML5 Canvas", "MediaPipe", "Web Audio API", "Python"],
+    individualContribution:
+      "Implemented hand-gesture recognition mappings (Point, Peace Sign orbiting ring, Pinch Grab, Three-Finger Runes Toggle, and Flick Burst); authored the Canvas 2D spark and sacred-geometry mandala renderer, procedural audio synthesizer, and mouse/touch fallback test mode.",
+    githubUrl: "https://github.com/Rathor-piyush8116/doc-stange",
+    documentationUrl: "https://github.com/Rathor-piyush8116/doc-stange#readme",
+    liveDemoUrl: "https://rathor-piyush8116.github.io/doc-stange/",
+    featured: true,
+    highlights: [
+      "Real-time MediaPipe HandLandmarker webcam gesture controls",
+      "60 FPS Canvas 2D fiery sparks & Kamar-Taj sacred geometry",
+      "Procedural Web Audio API sound effects & dynamic HSL color blending",
+      "Interactive mouse/touch test mode when webcam is unavailable"
     ]
   }
 ];

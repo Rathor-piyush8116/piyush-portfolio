@@ -45,7 +45,6 @@ export default function Skills() {
   const categories = [
     { id: 'all', label: 'All Technologies' },
     { id: 'languages', label: 'Languages' },
-    { id: 'frameworks', label: 'Frameworks' },
     { id: 'dev-tools', label: 'Dev Tools' },
     { id: 'collaborative-tools', label: 'Version Control' }
   ];

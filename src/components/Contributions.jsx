@@ -1,32 +1,15 @@
-import React, { useState } from 'react';
-import { motion, AnimatePresence } from 'framer-motion';
+import React from 'react';
+import { motion } from 'framer-motion';
 import {
   GitPullRequest,
-  GitMerge,
   ExternalLink,
-  ChevronDown,
-  ChevronUp,
-  CheckCircle2,
-  FileCode,
   Sparkles,
   FolderGit2,
-  Layers,
-  Clock,
-  PlusCircle,
   AlertCircle
 } from 'lucide-react';
 import { saiContributions, personalInfo } from '../data/portfolioData';
 
 export default function Contributions() {
-  // Keep track of which PR card is expanded
-  const [expandedPrs, setExpandedPrs] = useState({ 'pr-01': true });
-
-  const toggleExpand = (id) => {
-    setExpandedPrs((prev) => ({
-      ...prev,
-      [id]: !prev[id]
-    }));
-  };
 
   return (
     <section id="contributions" className="py-24 relative overflow-hidden">
@@ -142,178 +125,6 @@ export default function Contributions() {
 
           </div>
         </motion.div>
-
-        {/* Pull Requests Showcase List */}
-        <div className="space-y-6">
-          <div className="flex items-center justify-between pb-2">
-            <h3 className="text-xl font-bold text-white flex items-center gap-2">
-              <GitMerge className="w-5 h-5 text-amber-400" />
-              <span>Verified Pull Request Contributions</span>
-            </h3>
-            <span className="text-xs font-mono text-neutral-400">
-              Showing {saiContributions.pullRequests.length} of {saiContributions.pullRequests.length} verified submissions
-            </span>
-          </div>
-
-          {saiContributions.pullRequests.map((pr, index) => {
-            const isExpanded = !!expandedPrs[pr.id];
-
-            return (
-              <motion.div
-                key={pr.id}
-                initial={{ opacity: 0, y: 20 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
-                transition={{ duration: 0.5, delay: index * 0.1 }}
-                className="glass-card rounded-2xl border border-white/10 hover:border-amber-500/40 overflow-hidden transition-all duration-300"
-              >
-                {/* PR Main Header Card */}
-                <div className="p-6 sm:p-7">
-                  
-                  {/* Top Badges & Meta */}
-                  <div className="flex flex-wrap items-center justify-between gap-3 mb-4">
-                    <div className="flex items-center gap-2.5">
-                      {/* Task ID Badge */}
-                      <span className="px-3 py-1 rounded-lg bg-amber-500/15 border border-amber-500/30 text-amber-300 text-xs font-mono font-bold tracking-wide">
-                        {pr.taskId}
-                      </span>
-
-                      {/* PR Number */}
-                      <span className="text-xs font-mono text-neutral-400">
-                        {pr.prNumber}
-                      </span>
-
-                      {/* Status */}
-                      <span className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-emerald-500/15 border border-emerald-500/30 text-emerald-400 text-xs font-mono">
-                        <CheckCircle2 className="w-3.5 h-3.5 text-emerald-400" />
-                        {pr.status}
-                      </span>
-                    </div>
-
-                    <div className="flex items-center gap-4 text-xs font-mono text-neutral-400">
-                      <span className="flex items-center gap-1">
-                        <Clock className="w-3.5 h-3.5 text-neutral-500" />
-                        {pr.mergeDate}
-                      </span>
-                      <span className="hidden sm:inline-block">
-                        Branch: <code className="text-amber-300/90">{pr.branch}</code>
-                      </span>
-                    </div>
-                  </div>
-
-                  {/* PR Title */}
-                  <h4 className="text-lg sm:text-xl font-bold text-white hover:text-amber-300 transition-colors">
-                    {pr.title}
-                  </h4>
-
-                  {/* Technology Tags */}
-                  <div className="flex flex-wrap gap-1.5 mt-3">
-                    {pr.tags.map((tag, tIdx) => (
-                      <span
-                        key={tIdx}
-                        className="px-2.5 py-0.5 rounded-md bg-neutral-900 border border-white/5 text-[11px] font-mono text-neutral-300"
-                      >
-                        {tag}
-                      </span>
-                    ))}
-                  </div>
-
-                  {/* Code Modification Summary */}
-                  <div className="mt-4 pt-4 border-t border-white/5 grid grid-cols-1 lg:grid-cols-12 gap-6">
-                    <div className="lg:col-span-8 space-y-2">
-                      <div className="text-xs font-mono text-neutral-400 uppercase tracking-wider">
-                        Code Modifications Summary:
-                      </div>
-                      <p className="text-sm text-neutral-300 leading-relaxed font-light">
-                        {pr.codeModifications}
-                      </p>
-                    </div>
-
-                    {/* Stats & Actions */}
-                    <div className="lg:col-span-4 flex flex-col justify-between items-start lg:items-end gap-3">
-                      <div className="flex items-center gap-3 text-xs font-mono">
-                        <span className="text-emerald-400">+{pr.additions}</span>
-                        <span className="text-rose-400">-{pr.deletions}</span>
-                        <span className="text-neutral-500">•</span>
-                        <span className="text-neutral-400">{pr.filesChangedCount} files changed</span>
-                      </div>
-
-                      <div className="flex items-center gap-2 w-full lg:w-auto">
-                        {/* Direct GitHub PR Link (Mandatory Requirement) */}
-                        <a
-                          href={pr.directPrUrl}
-                          target="_blank"
-                          rel="noopener noreferrer"
-                          className="flex-1 lg:flex-none inline-flex items-center justify-center gap-2 px-3.5 py-2 rounded-xl text-xs font-mono text-neutral-200 bg-neutral-900 hover:bg-neutral-800 border border-white/10 hover:border-amber-500/40 transition-colors"
-                          title="Open GitHub PR in new tab"
-                        >
-                          <GitPullRequest className="w-3.5 h-3.5 text-amber-400" />
-                          <span>View on GitHub</span>
-                          <ExternalLink className="w-3 h-3 text-neutral-500" />
-                        </a>
-
-                        {/* Expand Rationale Button */}
-                        <button
-                          onClick={() => toggleExpand(pr.id)}
-                          className="inline-flex items-center justify-center gap-1.5 px-3 py-2 rounded-xl text-xs font-mono text-amber-300 hover:text-amber-200 bg-amber-500/10 hover:bg-amber-500/20 border border-amber-500/20 transition-colors cursor-pointer"
-                          aria-label="Toggle technical rationale"
-                        >
-                          <span>{isExpanded ? 'Hide Details' : 'View Rationale'}</span>
-                          {isExpanded ? <ChevronUp className="w-3.5 h-3.5" /> : <ChevronDown className="w-3.5 h-3.5" />}
-                        </button>
-                      </div>
-                    </div>
-                  </div>
-
-                </div>
-
-                {/* Expandable Technical Rationale & Files Drawer */}
-                <AnimatePresence>
-                  {isExpanded && (
-                    <motion.div
-                      initial={{ opacity: 0, height: 0 }}
-                      animate={{ opacity: 1, height: 'auto' }}
-                      exit={{ opacity: 0, height: 0 }}
-                      transition={{ duration: 0.3 }}
-                      className="border-t border-white/10 bg-neutral-950/80 px-6 sm:px-7 py-5 space-y-4"
-                    >
-                      {/* Technical Rationale (Mandatory Academic Requirement) */}
-                      <div className="space-y-1.5">
-                        <div className="text-xs font-mono text-amber-400 uppercase tracking-wider flex items-center gap-1.5 font-semibold">
-                          <Sparkles className="w-3.5 h-3.5" />
-                          Technical Rationale & Architectural Justification:
-                        </div>
-                        <p className="text-xs sm:text-sm text-neutral-300 leading-relaxed font-light bg-neutral-900/60 p-3.5 rounded-xl border border-white/5">
-                          {pr.technicalRationale}
-                        </p>
-                      </div>
-
-                      {/* Modified Files List */}
-                      <div className="space-y-1.5">
-                        <div className="text-xs font-mono text-neutral-400 uppercase tracking-wider flex items-center gap-1.5">
-                          <FileCode className="w-3.5 h-3.5 text-neutral-500" />
-                          Primary Modified Files in this Pull Request:
-                        </div>
-                        <div className="grid grid-cols-1 sm:grid-cols-3 gap-2">
-                          {pr.keyFiles.map((file, fIdx) => (
-                            <div
-                              key={fIdx}
-                              className="px-3 py-2 rounded-lg bg-neutral-900/40 border border-white/5 font-mono text-xs text-neutral-300 flex items-center gap-2"
-                            >
-                              <span className="w-1.5 h-1.5 rounded-full bg-amber-400" />
-                              <span className="truncate">{file}</span>
-                            </div>
-                          ))}
-                        </div>
-                      </div>
-                    </motion.div>
-                  )}
-                </AnimatePresence>
-
-              </motion.div>
-            );
-          })}
-        </div>
 
         {/* Academic Contribution Notice & Editing Instructions */}
         <div className="mt-12 p-6 rounded-2xl glass-card border border-amber-500/20 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
